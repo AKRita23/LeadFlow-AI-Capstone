@@ -7,7 +7,8 @@ This is a winning capstone project that was developed for ‘Building Problem Fi
 ## Demo
 
 Short walkthrough of the inbound lead → triage → buyer/capacity → routing → assignment flow:
-**[Demo Slides:](https://docs.google.com/presentation/d/1GilkTOuUqtqtK04XDlXU-C5ytQWEXfqqTsFsUNgu_7Q/edit?usp=sharing)**
+
+**[Demo Slides](https://docs.google.com/presentation/d/1GilkTOuUqtqtK04XDlXU-C5ytQWEXfqqTsFsUNgu_7Q/edit?usp=sharing)**
 
 **[Watch the demo video](https://github.com/abhipill/LeadFlow-AI-Capstone/releases/download/demo-video/LeadFlowAI_demo.mp4)** ([release page](https://github.com/abhipill/LeadFlow-AI-Capstone/releases/tag/demo-video))
 
